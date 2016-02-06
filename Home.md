@@ -46,3 +46,11 @@ global_dict = {"diff": sympy.Derivative, "integrate": sympy.Integral}
 # To actual perform symbolic differentiation/integration:
 expr.doit()
 ```
+
+Add in assumptions about variables?
+```python
+from sympy.assumptions.refine import refine, Q
+
+for x in expr.free_symbols:
+    expr = refine(expr, Q.positive(x))
+```
