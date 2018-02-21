@@ -4,7 +4,7 @@ The `equality-checker` returns two pieces of information about the equality of t
 
 #### Exact Equality
 
-Exact equality expresses a statement about the syntactic equality of the two expressions; they take the same form as one another up to commutivity of addition and multiplication. In this way, the expression `x + y` is exactly equal to `y + x` but `x**2 + 2xy + y**2` is not exactly equal to `(x + y)**2`. It also allows distinguishing between expressions like `cos(x)` and `cos(-x)`.
+Exact equality expresses a statement about the syntactic equality of the two expressions; they take the same form as one another up to commutativity of addition and multiplication. In this way, the expression `x + y` is exactly equal to `y + x` but `x**2 + 2xy + y**2` is not exactly equal to `(x + y)**2`. It also allows distinguishing between expressions like `cos(x)` and `cos(-x)`.
 
 This exact equality is often unimportant, but allows a distinction between unfactorised and factorised forms to be made, or notational conventions to be enforced.
 
