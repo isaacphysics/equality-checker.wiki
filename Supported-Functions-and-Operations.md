@@ -30,7 +30,8 @@ _No inverse reciprocal hyperbolic trig functions_
 #### Logarithms and Exponentials
 
 * Exponential function (`exp()`)
-* Natural logarithm (`ln()`, `log()`)
+* Natural logarithm (`ln()`)
+* Base 10 logarithm (`log()`)
 * Logs to other bases (`log(x, base)`)
 
 #### Other Basic Functions
