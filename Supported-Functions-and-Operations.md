@@ -1,6 +1,4 @@
-# Supported Functions and Operations
-
-## Maths
+# Maths
 #### Standard Operations
 
 * Addition (`+`) and Subtraction (`-`)
@@ -48,7 +46,7 @@ _No inverse reciprocal hyperbolic trig functions_
 * Equations (`x == y`)
 * Inequalities (`x < y`)
 
-## Logic
+# Logic
 
 #### Basic operations
 
