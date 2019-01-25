@@ -1,13 +1,13 @@
 # Supported Functions and Operations
 
+## Maths
 #### Standard Operations
 
-* Addition (`+`)
+* Addition (`+`) and Subtraction (`-`)
 * Multiplication (`*`, implicitly `xy`, implicitly `x y`)
+* Division (`/`)
 * Exponentiation (`**`, `^`)
 * Unary Negation (`-`)
-
-_Where division and subtraction are expressible in terms of the above_
 
 #### Numbers
 
@@ -47,3 +47,16 @@ _No inverse reciprocal hyperbolic trig functions_
 
 * Equations (`x == y`)
 * Inequalities (`x < y`)
+
+## Logic
+
+#### Basic operations
+
+* AND (`&`, `and`)
+* OR (`|`, `or`)
+* NOT (`~`, `not`)
+
+#### Equivalence and implication
+
+* Implication (`>>`, `<<`, `Implies(P, Q)`)
+* Equivalence (`==`)
